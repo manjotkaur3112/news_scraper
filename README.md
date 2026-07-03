@@ -1,4 +1,4 @@
-# TOI News Scraper
+# News Scraper
 
 ## About
 
